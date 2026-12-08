@@ -1,0 +1,10 @@
+import { createRequire } from 'node:module';
+const require = createRequire('D:/Project/chatgpt-bridge/package.json');
+const { chromium } = require('playwright');
+const b = await chromium.connectOverCDP('http://127.0.0.1:9222');
+const page = b.contexts()[0].pages().find(p => p.url().includes('pfbid0HbhQbUwPgKLdtrpv6ewSE61e8pf2rDP4BBrmCoL7pPxmDNoU1rUr5f6h17iJz8qZl'));
+console.log(page.url());
+const l = await page.evaluate(() => [...document.querySelectorAll('[aria-label]')].map(x => x.getAttribute('aria-label')).filter(s => s.length < 50));
+console.log(JSON.stringify([...new Set(l)]));
+await page.screenshot({ path: 'D:/Project/rust101-ebook/_promo/e0.png' });
+await b.close();

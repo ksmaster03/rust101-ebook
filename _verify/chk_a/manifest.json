@@ -1,0 +1,188 @@
+[
+ {
+  "dir": "ch06_01",
+  "kind": "snip",
+  "ch": "ch06",
+  "block": 1
+ },
+ {
+  "dir": "ch06_02",
+  "kind": "snip",
+  "ch": "ch06",
+  "block": 2
+ },
+ {
+  "dir": "ch06_03",
+  "kind": "snip",
+  "ch": "ch06",
+  "block": 3
+ },
+ {
+  "dir": "ch06_04",
+  "kind": "snip",
+  "ch": "ch06",
+  "block": 4
+ },
+ {
+  "dir": "ch06_05",
+  "kind": "snip",
+  "ch": "ch06",
+  "block": 5
+ },
+ {
+  "dir": "ch08_01",
+  "kind": "snip",
+  "ch": "ch08",
+  "block": 1
+ },
+ {
+  "dir": "ch08_02",
+  "kind": "snip",
+  "ch": "ch08",
+  "block": 2
+ },
+ {
+  "dir": "ch08_03",
+  "kind": "fail",
+  "ch": "ch08",
+  "block": 3
+ },
+ {
+  "dir": "ch08_04",
+  "kind": "snip",
+  "ch": "ch08",
+  "block": 4
+ },
+ {
+  "dir": "ch08_05",
+  "kind": "fail",
+  "ch": "ch08",
+  "block": 5
+ },
+ {
+  "dir": "ch08_06",
+  "kind": "snip",
+  "ch": "ch08",
+  "block": 6
+ },
+ {
+  "dir": "ch08_07",
+  "kind": "fail",
+  "ch": "ch08",
+  "block": 7
+ },
+ {
+  "dir": "ch08_08",
+  "kind": "snip",
+  "ch": "ch08",
+  "block": 8
+ },
+ {
+  "dir": "ch08_09",
+  "kind": "snip",
+  "ch": "ch08",
+  "block": 9
+ },
+ {
+  "dir": "ch09_01",
+  "kind": "snip",
+  "ch": "ch09",
+  "block": 1
+ },
+ {
+  "dir": "ch09_02",
+  "kind": "snip",
+  "ch": "ch09",
+  "block": 2
+ },
+ {
+  "dir": "ch09_03",
+  "kind": "snip",
+  "ch": "ch09",
+  "block": 3
+ },
+ {
+  "dir": "ch09_04",
+  "kind": "snip",
+  "ch": "ch09",
+  "block": 4
+ },
+ {
+  "dir": "ch09_05",
+  "kind": "fail",
+  "ch": "ch09",
+  "block": 5
+ },
+ {
+  "dir": "ch09_06",
+  "kind": "snip",
+  "ch": "ch09",
+  "block": 6
+ },
+ {
+  "dir": "ch09_07",
+  "kind": "snip",
+  "ch": "ch09",
+  "block": 7
+ },
+ {
+  "dir": "ch09_08",
+  "kind": "snip",
+  "ch": "ch09",
+  "block": 8
+ },
+ {
+  "dir": "ch15_01",
+  "kind": "fail",
+  "ch": "ch15",
+  "block": 1
+ },
+ {
+  "dir": "ch15_02",
+  "kind": "snip",
+  "ch": "ch15",
+  "block": 2
+ },
+ {
+  "dir": "ch15_03",
+  "kind": "snip",
+  "ch": "ch15",
+  "block": 3
+ },
+ {
+  "dir": "ch15_04",
+  "kind": "snip",
+  "ch": "ch15",
+  "block": 4
+ },
+ {
+  "dir": "ch15_05",
+  "kind": "snip",
+  "ch": "ch15",
+  "block": 5
+ },
+ {
+  "dir": "ch16_01",
+  "kind": "snip",
+  "ch": "ch16",
+  "block": 1
+ },
+ {
+  "dir": "ch16_02",
+  "kind": "snip",
+  "ch": "ch16",
+  "block": 2
+ },
+ {
+  "dir": "ch18_01",
+  "kind": "snip",
+  "ch": "ch18",
+  "block": 1
+ },
+ {
+  "dir": "ch18_02",
+  "kind": "snip",
+  "ch": "ch18",
+  "block": 2
+ }
+]

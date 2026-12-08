@@ -1,0 +1,16 @@
+@font-face{font-family:'Sarabun';font-style:normal;font-weight:normal;src:url("../fonts/Sarabun-Regular.ttf");}
+@font-face{font-family:'Sarabun';font-style:normal;font-weight:bold;src:url("../fonts/Sarabun-Bold.ttf");}
+@font-face{font-family:'Kanit';font-style:normal;font-weight:normal;src:url("../fonts/Kanit-Medium.ttf");}
+@font-face{font-family:'Kanit';font-style:normal;font-weight:bold;src:url("../fonts/Kanit-SemiBold.ttf");}
+body{font-family:'Sarabun','Leelawadee UI',Tahoma,sans-serif;line-height:1.8;}
+h1,h2,h3{font-family:'Kanit','Leelawadee UI',Tahoma,sans-serif;line-height:1.35;}
+code,pre{font-family:Consolas,'Sarabun','Leelawadee UI',Tahoma,monospace;}
+.deck{font-family:'Kanit',sans-serif;color:#444;}
+.outcomes{border-top:1px solid #222;border-bottom:1px solid #222;padding:.5em 0;margin:1em 0;}
+caption{text-align:left;font-weight:bold;padding-bottom:.3em;}
+dt{font-weight:bold;margin-top:.6em;}dd{margin-left:1.2em;}
+pre{white-space:pre-wrap;font-size:.85em;}
+blockquote{margin:1em 0;padding:.4em 0;border-top:1px solid #222;border-bottom:1px solid #222;}
+table{border-collapse:collapse;border-top:1px solid #222;border-bottom:1px solid #222;}th,td{border-bottom:1px solid #aaa;padding:4px 8px 4px 0;text-align:left;}
+figure{margin:1em 0;text-align:center;}figure img{max-width:100%;}figcaption{font-size:.85em;color:#666;}
+.shoplogo{width:45%;max-width:260px;}

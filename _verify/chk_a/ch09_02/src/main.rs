@@ -1,0 +1,19 @@
+impl Expense {
+    fn new(id: u32, title: &str, amount: i64, category: Category) -> Expense {
+        Expense {
+            id,
+            title: String::from(title),
+            amount,
+            category,
+        }
+    }
+
+    fn describe(&self) -> String {
+        format!("#{} {} {} บาท", self.id, self.title, self.amount)
+    }
+}
+
+fn main() {
+    let coffee = Expense::new(4, "กาแฟ", 65, Category::Food);
+    println!("{}", coffee.describe());
+}

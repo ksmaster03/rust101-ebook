@@ -1,0 +1,82 @@
+- How Rust went from a side project to the world's most-loved programming language · MIT Technology Review · 2023-02-14 · https://www.technologyreview.com/2023/02/14/1067869/rust-worlds-fastest-growing-programming-language/
+- Announcing Rust 1.0 · Rust Blog · 2015-05-15 · https://blog.rust-lang.org/2015/05/15/Rust-1.0/
+- Announcing Rust 1.85.0 and Rust 2024 · Rust Blog · 2025-02-20 · https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/
+- Rust Foundation Announced · InfoQ · 2021-02-08 · https://www.infoq.com/news/2021/02/rust-foundation-announced
+- Rust Foundation Members · http://rustfoundation.org/members/
+- The Rust Programming Language · Klabnik, Nichols, Krycho · https://doc.rust-lang.org/book/
+- Edition Guide · https://doc.rust-lang.org/edition-guide/editions/index.html · Rust error codes · https://doc.rust-lang.org/error_codes/E0382.html
+- Install Rust · https://www.rust-lang.org/tools/install · rustup book (Windows MSVC) · https://rust-lang.github.io/rustup/installation/windows-msvc.html
+- Stack Overflow Developer Survey 2026 · https://survey.stackoverflow.co/2026/technology/data
+- Stack Overflow Developer Survey 2025 · https://survey.stackoverflow.co/2025/technology/
+- Stack Overflow Developer Survey 2024 · https://survey.stackoverflow.co/2024/technology
+- Stack Overflow Developer Survey 2022 · https://survey.stackoverflow.co/2022/
+- State of Rust 2025 · JetBrains Blog · 2026-02-11 · https://blog.jetbrains.com/rust/2026/02/11/state-of-rust-2025/
+- Rustlings · https://github.com/rust-lang/rustlings · Comprehensive Rust · https://google.github.io/comprehensive-rust/ · Rust by Example · https://doc.rust-lang.org/rust-by-example/
+- rustacean.net (Ferris) · https://www.rustacean.net/ · rust-analyzer · https://rust-analyzer.github.io/ · Rust Playground · https://github.com/rust-lang/rust-playground
+- channel-rust-stable.toml · Rust project · 2026-11-27 · https://static.rust-lang.org/dist/channel-rust-stable.toml
+- crates.io API (รุ่นของทุก crate) · ดึง 2026-12-08 · https://crates.io/api/v1/crates/<ชื่อ>
+- Announcing Rust 1.62.0 · Rust Blog · 2022-06-30 · https://blog.rust-lang.org/2022/06/30/Rust-1.62.0/
+- The Rust Programming Language, Chapter 2 · https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html
+- Cargo Book · https://doc.rust-lang.org/cargo/ (หน้า commands/cargo-add, commands/cargo-install, reference/specifying-dependencies, reference/workspaces, guide/cargo-toml-vs-cargo-lock, reference/publishing, reference/profiles)
+- The Rust Reference: Linkage · https://doc.rust-lang.org/reference/linkage.html · rustup book: Cross-compilation · https://rust-lang.github.io/rustup/cross-compilation.html
+- min-sized-rust · https://github.com/johnthagen/min-sized-rust · cargo-dist · https://github.com/axodotdev/cargo-dist
+- serde · https://raw.githubusercontent.com/serde-rs/serde/master/README.md · serde_json · https://raw.githubusercontent.com/serde-rs/json/master/README.md · Release v1.0.220 · 2025-09-13 · https://github.com/serde-rs/serde/releases/tag/v1.0.220
+- anyhow · https://raw.githubusercontent.com/dtolnay/anyhow/master/README.md · thiserror · https://raw.githubusercontent.com/dtolnay/thiserror/master/README.md · Release 2.0.0 · 2024-11-06 · https://github.com/dtolnay/thiserror/releases/tag/2.0.0
+- tokio (tag tokio-1.54.1 · 2026-10-21) · https://raw.githubusercontent.com/tokio-rs/tokio/tokio-1.54.1/
+- reqwest (tag v0.13.5 · 2026-09-08) · https://raw.githubusercontent.com/seanmonstar/reqwest/v0.13.5/ · blog · 2025-12-30 · https://seanmonstar.com/blog/reqwest-v013-rustls-default/
+- aws-lc-rs · https://raw.githubusercontent.com/aws/aws-lc-rs/main/aws-lc-rs/README.md · https://aws.github.io/aws-lc-rs/requirements/windows
+- axum (tag axum-v0.8.9 · 2026-04-14) · https://raw.githubusercontent.com/tokio-rs/axum/axum-v0.8.9/axum/ · CHANGELOG · https://raw.githubusercontent.com/tokio-rs/axum/main/axum/CHANGELOG.md · Announcing axum 0.8.0 · 2025-01-01 · https://tokio.rs/blog/2025-01-01-announcing-axum-0-8-0
+- clap (tag v4.6.10) · https://raw.githubusercontent.com/clap-rs/clap/v4.6.10/
+- rusqlite · https://raw.githubusercontent.com/rusqlite/rusqlite/master/README.md · sqlx · https://raw.githubusercontent.com/launchbadge/sqlx/main/README.md · tracing · https://raw.githubusercontent.com/tokio-rs/tracing/master/README.md
+- rand · https://raw.githubusercontent.com/rust-random/rand/master/CHANGELOG.md
+- Sunsetting the rustwasm GitHub org · Inside Rust · 2025-07-21 · https://blog.rust-lang.org/inside-rust/2025/07/21/sunsetting-the-rustwasm-github-org
+- wasm-pack · https://raw.githubusercontent.com/wasm-bindgen/wasm-pack/master/README.md · wasm-bindgen · https://wasm-bindgen.github.io/wasm-bindgen/examples/hello-world.html
+- Leptos · https://raw.githubusercontent.com/leptos-rs/leptos/main/README.md · Dioxus Release v0.7.11 · 2026-11-27 · https://github.com/DioxusLabs/dioxus/releases/tag/v0.7.11
+- Tauri · https://v2.tauri.app/start/ · https://v2.tauri.app/start/prerequisites/
+- Claude Code docs (Anthropic): Advanced setup https://code.claude.com/docs/en/setup.md · Overview https://code.claude.com/docs/en/overview.md · Memory https://code.claude.com/docs/en/memory.md · Best practices https://code.claude.com/docs/en/best-practices.md · Commands https://code.claude.com/docs/en/commands.md · Hooks guide https://code.claude.com/docs/en/hooks-guide.md · Subagents https://code.claude.com/docs/en/sub-agents.md · Skills https://code.claude.com/docs/en/skills.md · Plugins reference https://code.claude.com/docs/en/plugins-reference.md · Permission modes https://code.claude.com/docs/en/permission-modes.md · VS Code https://code.claude.com/docs/en/vs-code.md · JetBrains https://code.claude.com/docs/en/jetbrains.md · Headless https://code.claude.com/docs/en/headless.md · Agent SDK overview https://code.claude.com/docs/en/agent-sdk/overview.md · MCP https://code.claude.com/docs/en/mcp.md
+- Claude pricing · Anthropic · https://claude.com/pricing
+- Claude API docs (Anthropic): Models overview https://platform.claude.com/docs/en/about-claude/models/overview.md · Pricing https://platform.claude.com/docs/en/about-claude/pricing.md · Get started https://platform.claude.com/docs/en/get-started.md · API versions https://platform.claude.com/docs/en/api/versioning.md · Create a Message https://platform.claude.com/docs/en/api/messages/create.md · Streaming https://platform.claude.com/docs/en/build-with-claude/streaming.md · Tool use https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview.md · Prompt caching https://platform.claude.com/docs/en/build-with-claude/prompt-caching.md · Errors https://platform.claude.com/docs/en/api/errors.md · SDKs, CLI, and libraries https://platform.claude.com/docs/en/api/client-sdks.md · Developer API keys https://platform.claude.com/docs/en/manage-claude/api-keys.md · Get your API key https://platform.claude.com/docs/en/get-api-key.md · Authentication https://platform.claude.com/docs/en/manage-claude/authentication.md
+- GitHub Search API (org:anthropics language:rust) · GitHub · https://api.github.com/search/repositories?q=org:anthropics+language:rust&per_page=20
+- crates.io API (rmcp, reqwest, anthropic-ai-sdk ฯลฯ) · crates.io · https://crates.io/api/v1/crates/rmcp , https://crates.io/api/v1/crates/reqwest , https://crates.io/api/v1/crates?q=anthropic&sort=downloads&per_page=12
+- README genai · jeremychone · https://raw.githubusercontent.com/jeremychone/rust-genai/main/README.md · README rig · 0xPlaygrounds · https://raw.githubusercontent.com/0xPlaygrounds/rig/main/README.md
+- rust-sdk (README, rmcp Cargo.toml, transport.rs, examples) · modelcontextprotocol · https://raw.githubusercontent.com/modelcontextprotocol/rust-sdk/main/README.md
+- MCP Versioning · Model Context Protocol · https://modelcontextprotocol.io/specification/versioning · Transports (2026-07-28) https://modelcontextprotocol.io/specification/2026-07-28/basic/transports · stdio https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio.md
+- Architecture overview · Model Context Protocol · https://modelcontextprotocol.io/docs/learn/architecture
+- Building a C compiler with a team of parallel Claudes · Anthropic Engineering (Nicholas Carlini) · 2026-02-05 · https://www.anthropic.com/engineering/building-c-compiler · repo https://github.com/anthropics/claudes-c-compiler
+- Migrating our Messages API to Rust · Anthropic Research · 2026-11-25 · https://www.anthropic.com/research/migrating-api-to-rust
+- How Anthropic runs large-scale code migrations with Claude Code · Anthropic · 2026-07-16 · https://claude.com/blog/ai-code-migration
+- Ladybird adopts Rust, with help from AI · Ladybird (Andreas Kling) · 2026-02-23 · https://ladybird.org/posts/adopting-rust/
+- DARPA TRACTOR · DARPA · ไม่มีวันที่ · https://www.darpa.mil/research/programs/translating-all-c-to-rust · DARPA news · 2024-07-31 · https://www.darpa.mil/news/2024/memory-safety-vulnerabilities
+- Coding Rust with Claude Code and Codex · Tigran Bayburtsyan (dev.to) · 2025-12-29 · https://dev.to/tigranbs/coding-rust-with-claude-code-and-codex-2c4j
+- We need a safer systems programming language · MSRC Blog · 18 ก.ค. 2019 · https://www.microsoft.com/en-us/msrc/blog/2019/07/we-need-a-safer-systems-programming-language
+- Why Rust for safe systems programming · MSRC · 22 ก.ค. 2019 · https://www.microsoft.com/en-us/msrc/blog/2019/07/why-rust-for-safe-systems-programming
+- Safer drivers, stronger devices · Microsoft Tech Community · 24 ก.ค. 2025 · https://techcommunity.microsoft.com/blog/SurfaceITPro/safer-drivers-stronger-devices/4431411
+- Towards Rust in Windows Drivers · Microsoft Tech Community · 2 ก.ย. 2025 · https://techcommunity.microsoft.com/blog/windowsdriverdev/towards-rust-in-windows-drivers/4449718
+- Denial of Fuzzing: Rust in the Windows Kernel · Check Point Research · 16 ต.ค. 2025 · https://research.checkpoint.com/2025/denial-of-fuzzing-rust-in-the-windows-kernel/
+- Eliminating Memory Safety Vulnerabilities at the Source · Google Security Blog · 25 ก.ย. 2024 · https://security.googleblog.com/2024/09/eliminating-memory-safety-vulnerabilities-Android.html
+- Rust in Android: move fast and fix things · Google · 13 พ.ย. 2025 · https://blog.google/security/rust-in-android-move-fast-fix-things/
+- Rust fact vs. fiction: 5 Insights from Google's Rust journey in 2022 · Google Open Source Blog · 27 มิ.ย. 2023 · https://opensource.googleblog.com/2023/06/rust-fact-vs-fiction-5-insights-from-googles-rust-journey-2022.html
+- Google Rust productivity (Lars Bergstrom) · The Register · 31 มี.ค. 2024 · https://www.theregister.com/2024/03/31/rust_google_c
+- Memory Safety Fact Sheet · ONCD (whitehouse.gov archive) · 26 ก.พ. 2024 · https://bidenwhitehouse.archives.gov/oncd/briefing-room/2024/02/26/memory-safety-fact-sheet
+- [PATCH] rust: conclude the Rust experiment · Miguel Ojeda, LKML · 12 ธ.ค. 2025 · https://lkml.iu.edu/hypermail/linux/kernel/2512.1/06411.html
+- Maintainers Summit report · LWN.net · 10 ธ.ค. 2025 · https://lwn.net/Articles/1049831/
+- Inside a super fast CSS engine: Quantum CSS (aka Stylo) · Mozilla Hacks · 22 ส.ค. 2017 · https://hacks.mozilla.org/2017/08/inside-a-super-fast-css-engine-quantum-css-aka-stylo/
+- Sustainability with Rust · AWS Open Source Blog · 11 ก.พ. 2022 · https://aws.amazon.com/blogs/opensource/sustainability-with-rust/
+- How we built Pingora · Cloudflare Blog · 14 ก.ย. 2022 · https://blog.cloudflare.com/how-we-built-pingora-the-proxy-that-connects-cloudflare-to-the-internet/
+- Cloudflare outage on November 18, 2025 · Cloudflare Blog · 18 พ.ย. 2025 · https://blog.cloudflare.com/18-november-2025-outage/
+- Why Discord is switching from Go to Rust · Discord Blog · 4 ก.พ. 2020 · https://discord.com/blog/why-discord-is-switching-from-go-to-rust
+- Rust in production at Figma · Figma Blog · 2 พ.ค. 2018 · https://www.figma.com/blog/rust-in-production-at-figma/
+- Rewriting the heart of our sync engine · Dropbox Tech Blog · 9 มี.ค. 2020 · https://dropbox.tech/infrastructure/rewriting-the-heart-of-our-sync-engine
+- npm Rust case study · InfoQ · 10 มี.ค. 2019 · https://www.infoq.com/news/2019/03/rust-npm-performance/
+- 1Password 8: The Story So Far · 1Password Blog · 12 ส.ค. 2021 · https://1password.com/blog/1password-8-the-story-so-far
+- Counter Service: How we rewrote it in Rust · Grab Engineering Blog · 20 มิ.ย. 2025 · https://engineering.grab.com/counter-service-how-we-rewrote-it-in-rust
+- Rust is rolling off the Volvo assembly line · Tweede golf · 7 ต.ค. 2024 · https://tweedegolf.nl/en/blog/137/rust-is-rolling-off-the-volvo-assembly-line/
+- 2024 State of Rust Survey Results · Rust Blog · 13 ก.พ. 2025 · https://blog.rust-lang.org/2025/02/13/2024-State-Of-Rust-Survey-results/
+- Rust Project Goals 2025H1: async · rust-lang.org · 2025 · https://goals.rust-lang.org/2025h1/async.html
+- ripgrep · GitHub · https://github.com/BurntSushi/ripgrep
+- uv · Astral · https://github.com/astral-sh/uv · Ruff · Astral · https://github.com/astral-sh/ruff
+- Deno · GitHub · https://github.com/denoland/deno
+- Polars · GitHub · https://github.com/pola-rs/polars
+- Zed · https://zed.dev/llms.txt
+- Turbopack · Next.js docs · lastUpdated 25 พ.ย. 2026 · https://nextjs.org/docs/app/api-reference/turbopack
+- Ferrocene · https://ferrocene.dev/

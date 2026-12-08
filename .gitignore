@@ -1,0 +1,47 @@
+# ผลลัพธ์ build (HTML/PDF/EPUB) regen ได้จาก `node build-book.mjs` และอัปขึ้นร้านแล้ว
+dist*/
+book.md
+diagrams/
+# ภาพต้นฉบับดิบ PNG regen ได้จาก prompts.json (build ใช้ .jpg ที่บีบแล้ว)
+images/*.png
+
+# สำรอง/ของชั่วคราวระหว่างทำงาน
+_bak_paid/
+_dl/
+_old/
+_review/
+_review2/
+_shots/
+raw.bak*/
+raw-v4/
+*.bak
+build-book.mjs.bak-*
+*.log
+*.tmp.md
+*.hold
+node_modules/
+
+# ตรวจโค้ด Rust: โฟลเดอร์ build ของ cargo ใหญ่หลายร้อย MB เก็บไว้แค่สคริปต์และซอร์ส
+_verify/size/
+_verify/smoke/
+_verify/spot/
+**/target/
+
+# อัปร้าน: สคริปต์/SQL มีรายละเอียดระบบหลังร้าน (บัญชี AWS, เครื่อง, ฐานข้อมูล) ไม่ขึ้น repo สาธารณะ
+_upload/
+# ไฟล์ดิบที่ดึงจากบันทึกงานของ agent ระหว่างเขียนเล่ม
+_glossary_raw.txt
+
+# โปรโมท FB: ภาพหน้าจอจากเบราว์เซอร์ (มีฟีด/โฆษณาของคนอื่น) เก็บไว้แค่การ์ดกับสคริปต์
+_promo/*.png
+_promo/grp/
+_promo/cards_paid/
+_promo/*state.json
+_promo/*.log
+
+# credentials กันพลาด
+*.env
+.env*
+*.pem
+*.key
+*accessKeys*.csv

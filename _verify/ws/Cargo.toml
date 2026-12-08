@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["guess_number", "tangnote", "fetch_many", "tangnote_web", "ask_claude", "tangnote_mcp", "basics"]

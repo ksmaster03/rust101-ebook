@@ -1,0 +1,17 @@
+[
+  {
+    "image": "D:/Project/rust101-ebook/images/cover-shifted.jpg",
+    "out": "D:/Project/rust101-ebook/images/cover.jpg",
+    "fontsDir": "D:/Project/rust101-ebook/fonts",
+    "kicker": "E-BOOK 2569 · 20 บท",
+    "title": [
+      "Rust 101",
+      "(Not 67)"
+    ],
+    "subtitle": "เรียนภาษา Rust ตั้งแต่ศูนย์<br>โดยมี Claude เป็นคู่หู",
+    "footer": "จากโปรแกรมแรก ถึงเว็บ API และ MCP server",
+    "accent": "#c2410c",
+    "theme": "light",
+    "scrim": "rgba(247,236,220,.0)"
+  }
+]

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600;700&family=Inter+Tight:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#888;font-family:"IBM Plex Sans Thai",Tahoma,sans-serif}
+.card{width:1080px;height:1080px;position:relative;overflow:hidden;margin-bottom:20px;display:flex;flex-direction:column}
+.c{background:#f7efe4;color:#1a1a1a}.o{background:#c2410c;color:#fff}.w{background:#fff;color:#1a1a1a}
+h1,h2{font-family:"Inter Tight","IBM Plex Sans Thai",sans-serif;margin:0;line-height:1.2}
+.foot{margin-top:auto;padding:0 72px 48px;font-size:26px;display:flex;justify-content:space-between;align-items:end}
+.c .foot,.w .foot{color:#55595f}.o .foot{color:#ffe4d6}
+.foot b{font-weight:600}
+/* k1 ปก */
+.hero{display:grid;grid-template-columns:480px 1fr;gap:48px;padding:72px 72px 0;align-items:center}
+.hero img{width:480px;height:720px;object-fit:cover;border-radius:10px;box-shadow:0 18px 40px rgba(60,30,10,.28)}
+.hero h1{font-size:74px;color:#1a1a1a}
+.hero .sub{font-size:32px;line-height:1.55;margin-top:22px}
+.facts{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:12px;font-size:28px;line-height:1.45}
+.facts li{border-top:2px solid #e2d2bf;padding-top:12px}
+.price{margin-top:30px;display:inline-block;background:#c2410c;color:#fff;font:800 40px "Inter Tight","IBM Plex Sans Thai",sans-serif;padding:14px 28px;border-radius:12px}
+/* k2 สารบัญ */
+.pad{padding:64px 72px 0}
+.pad h2{font-size:56px}
+.toc{columns:2;column-gap:36px;margin:44px 0 0;padding:0;list-style:none;font-size:24.5px;line-height:1.4;white-space:nowrap}
+.toc li{break-inside:avoid;display:grid;grid-template-columns:46px 1fr;margin-bottom:31px}
+.toc b{font-family:"Inter Tight",sans-serif;color:#c2410c}
+/* k3 สิ่งที่จะสร้าง */
+.build{list-style:none;padding:0;margin:40px 0 0;display:grid;gap:18px}
+.build li{display:grid;grid-template-columns:76px 1fr;gap:24px;align-items:center;background:rgba(255,255,255,.12);border-radius:18px;padding:18px 24px}
+.build b{width:76px;height:76px;border-radius:50%;background:#fff;color:#c2410c;display:grid;place-items:center;font:800 34px "Inter Tight",sans-serif}
+.build strong{font-size:35px;display:block;line-height:1.3}
+.build span{font-size:26px;color:#ffe4d6}
+.o .lead{font-size:30px;line-height:1.55;margin-top:18px;color:#ffe4d6}
+/* k4 ตัวอย่างหน้า */
+.pages{display:flex;gap:36px;justify-content:center;margin-top:34px}
+.pages img{height:600px;width:auto;border:2px solid #d9c8b4;border-radius:6px;box-shadow:0 10px 26px rgba(60,30,10,.18)}
+.note{font-size:28px;line-height:1.55;margin:30px 72px 0;text-align:center}
+</style></head><body>
+
+<section class="card c" id="k1">
+  <div class="hero">
+    <img src="img/cover.jpg" alt="">
+    <div>
+      <h1>Rust 101<br>(Not 67)</h1>
+      <p class="sub">เรียนภาษา Rust ตั้งแต่ศูนย์ โดยมี Claude เป็นคู่หู</p>
+      <ul class="facts">
+        <li>สำหรับคนไม่เคยเขียนโปรแกรม<br>และนักพัฒนา</li>
+        <li>20 บท · 259 หน้า<br>PDF และ EPUB</li>
+        <li>โค้ด 75 ชิ้น<br>ตรวจกับ Rust 1.100.1</li>
+      </ul>
+      <div class="price">แจกฟรี</div>
+    </div>
+  </div>
+  <div class="foot"><b>โกสินทร์ต้องบินได้</b><span>1 / 4</span></div>
+</section>
+
+<section class="card w" id="k2"><div class="pad">
+  <h2>ในเล่มมี 20 บท</h2>
+  <ol class="toc">
+    <li><b>1</b>Rust คืออะไร ทำไมคนทั้งโลกพูดถึง</li>
+    <li><b>2</b>โปรแกรมคืออะไร ฉบับคนไม่เคยเขียนโค้ด</li>
+    <li><b>3</b>ติดตั้ง Rust และรันโปรแกรมแรก</li>
+    <li><b>4</b>ให้ Claude เป็นครูส่วนตัว</li>
+    <li><b>5</b>ตัวแปร ชนิดข้อมูล และฟังก์ชัน</li>
+    <li><b>6</b>ตัดสินใจและทำซ้ำ: เกมทายเลขเกมแรก</li>
+    <li><b>7</b>Ownership: ใครเป็นเจ้าของข้อมูล</li>
+    <li><b>8</b>Borrowing: ให้ยืมโดยไม่ต้องยกให้</li>
+    <li><b>9</b>struct และ enum</li>
+    <li><b>10</b>รับมือข้อผิดพลาดแบบ Rust</li>
+    <li><b>11</b>Collections และ iterator</li>
+    <li><b>12</b>trait และ generic</li>
+    <li><b>13</b>module, crate และเทสต์</li>
+    <li><b>14</b>เครื่องมือ command line ตัวแรก</li>
+    <li><b>15</b>thread และ async</li>
+    <li><b>16</b>สร้างเว็บ API ด้วย axum</li>
+    <li><b>17</b>ทำงานกับ Claude Code แบบมืออาชีพ</li>
+    <li><b>18</b>เรียก Claude API จากโปรแกรม Rust</li>
+    <li><b>19</b>สร้าง MCP server ด้วย Rust</li>
+    <li><b>20</b>Rust ในโลกจริงและแผนเรียน 90 วัน</li>
+  </ol></div>
+  <div class="foot"><b>โกสินทร์ต้องบินได้</b><span>2 / 4</span></div>
+</section>
+
+<section class="card o" id="k3"><div class="pad">
+  <h2>อ่านจบแล้วสร้างอะไรได้</h2>
+  <p class="lead">ลงมือทำจริงทีละชิ้น โดยมี Claude คอยให้คำใบ้</p>
+  <ol class="build">
+    <li><b>1</b><div><strong>เกมทายเลข</strong><span>โปรแกรมแรกที่โต้ตอบกับเราได้</span></div></li>
+    <li><b>2</b><div><strong>tangnote</strong><span>เครื่องมือจดรายจ่ายบนหน้าจอ terminal</span></div></li>
+    <li><b>3</b><div><strong>เว็บ API ด้วย axum</strong><span>รับและสรุปรายจ่ายผ่านเว็บ</span></div></li>
+    <li><b>4</b><div><strong>เรียก Claude API</strong><span>ให้ Claude ช่วยสรุปรายจ่ายจากโปรแกรม Rust</span></div></li>
+    <li><b>5</b><div><strong>MCP server</strong><span>ให้ Claude ใช้เครื่องมือที่เราเขียนเอง</span></div></li>
+  </ol></div>
+  <div class="foot"><b>โกสินทร์ต้องบินได้</b><span>3 / 4</span></div>
+</section>
+
+<section class="card c" id="k4"><div class="pad"><h2>ตัวอย่างหน้าในเล่ม</h2></div>
+  <div class="pages"><img src="img/p004.png" alt=""><img src="img/p229.png" alt=""></div>
+  <p class="note">ภาพประกอบ 40 ภาพ แผนภาพ 80 รูป และผลรันจริงทุกตัวอย่าง</p>
+  <div class="foot"><b>โกสินทร์ต้องบินได้</b><span>4 / 4</span></div>
+</section>
+</body></html>
